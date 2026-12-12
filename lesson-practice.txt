@@ -1,2 +1,3 @@
 I am learning git fundamentals.
 This is my working directory practice.
+I am learning git step by step
